@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Freshly — Food delivery</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="nav wrap">
+      <a class="brand" href="#top">fresh<span>ly</span></a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a class="active" href="#top">Home</a>
+        <a href="#restaurants">Restaurants</a>
+        <a href="#how-it-works">How it works</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="location" id="locationBtn" aria-label="Set delivery location"><span>⌖</span> New Delhi</button>
+        <button class="cart-button" id="cartBtn" aria-label="Open cart"><span class="bag">▢</span><b id="cartCount">0</b></button>
+        <button class="menu-button" id="menuBtn" aria-label="Open menu">☰</button>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="offer-strip">
+        <div class="wrap"><span>✦</span> Get <b>20% off</b> your first order with code <strong>FRESH20</strong><a href="#restaurants">Order now →</a></div>
+      </section>
+      <section class="hero wrap">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> DELIVERING HAPPINESS, DAILY</p>
+          <h1>Good food,<br /><em>great mood.</em></h1>
+          <p class="hero-text">From your favourite local kitchens to your door, discover meals made to brighten your day.</p>
+          <div class="search-box">
+            <span class="pin">●</span>
+            <input id="addressInput" type="text" placeholder="Enter your delivery address" aria-label="Delivery address" />
+            <button id="findFood">Find food <span>→</span></button>
+          </div>
+          <div class="trust-row">
+            <div class="faces"><i></i><i></i><i></i><i></i></div>
+            <p><strong>50,000+</strong> happy foodies<br />ordering with Freshly</p>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="sun"></div>
+          <div class="dots"></div>
+          <div class="hero-image" role="img" aria-label="Bowl of colorful healthy food"></div>
+          <div class="float-card time-card"><span>⚡</span><div><small>Delivery in</small><strong>25–35 min</strong></div></div>
+          <div class="float-card rating-card"><span class="rating-icon">★</span><div><strong>4.9</strong><small>1k+ reviews</small></div></div>
+        </div>
+      </section>
+
+      <section class="categories wrap">
+        <div class="section-heading"><div><p class="eyebrow"><span></span> WHAT ARE YOU CRAVING?</p><h2>Explore by category</h2></div><a href="#restaurants">View all <span>→</span></a></div>
+        <div class="category-grid">
+          <button class="category selected" data-category="All"><span class="food-icon">🍽️</span><b>All</b></button>
+          <button class="category" data-category="Pizza"><span class="food-icon">🍕</span><b>Pizza</b></button>
+          <button class="category" data-category="Burgers"><span class="food-icon">🍔</span><b>Burgers</b></button>
+          <button class="category" data-category="Indian"><span class="food-icon">🍛</span><b>Indian</b></button>
+          <button class="category" data-category="Healthy"><span class="food-icon">🥗</span><b>Healthy</b></button>
+          <button class="category" data-category="Desserts"><span class="food-icon">🍰</span><b>Desserts</b></button>
+        </div>
+      </section>
+
+      <section class="restaurants-section" id="restaurants">
+        <div class="wrap">
+          <div class="section-heading"><div><p class="eyebrow"><span></span> TOP PICKS NEAR YOU</p><h2>Popular restaurants</h2></div><div class="carousel-controls"><button id="prev" aria-label="Previous restaurants">←</button><button id="next" aria-label="Next restaurants">→</button></div></div>
+          <div class="restaurant-grid" id="restaurantGrid"></div>
+        </div>
+      </section>
+
+      <section class="menu-section wrap" id="menu">
+        <div class="section-heading"><div><p class="eyebrow"><span></span> TODAY'S MOST LOVED</p><h2>Discover delicious dishes</h2><p class="section-intro">Handpicked favourites from nearby kitchens, made fresh when you order.</p></div><a href="#top">See full menu <span>→</span></a></div>
+        <div class="menu-tabs" role="tablist"><button class="menu-tab selected" data-dish-category="All">All dishes</button><button class="menu-tab" data-dish-category="Bestseller">Bestsellers</button><button class="menu-tab" data-dish-category="Vegetarian">Vegetarian</button><button class="menu-tab" data-dish-category="Dessert">Desserts</button></div>
+        <div class="dish-grid" id="dishGrid"></div>
+      </section>
+
+      <section class="feature-banner wrap">
+        <div class="feature-copy">
+          <p class="eyebrow"><span></span> FRESHLY PLUS</p>
+          <h2>More cravings.<br /><em>Less waiting.</em></h2>
+          <p>Enjoy free delivery and exclusive member-only offers from the restaurants you love.</p>
+          <button id="joinPlus">Explore Freshly Plus <span>→</span></button>
+        </div>
+        <div class="feature-art">
+          <div class="mini-card"><span>♨</span><b>Free delivery</b><small>On every order</small></div>
+          <div class="mini-card second"><span>✦</span><b>Extra savings</b><small>Member-only deals</small></div>
+        </div>
+      </section>
+
+      <section class="how wrap" id="how-it-works">
+        <div><p class="eyebrow"><span></span> SIMPLE AS 1, 2, 3</p><h2>Food, without<br />the fuss.</h2></div>
+        <div class="steps">
+          <article><span>01</span><div class="step-icon">⌖</div><h3>Choose your spot</h3><p>Tell us where you are and we’ll find delicious food around you.</p></article>
+          <article><span>02</span><div class="step-icon">☷</div><h3>Pick your favourites</h3><p>Browse menus, check reviews, and add the good stuff to your cart.</p></article>
+          <article><span>03</span><div class="step-icon">♨</div><h3>Enjoy the moment</h3><p>Track your order in real time and enjoy food delivered with care.</p></article>
+        </div>
+      </section>
+
+      <section class="reviews">
+        <div class="wrap">
+          <div class="section-heading"><div><p class="eyebrow"><span></span> LOVED BY LOCAL FOODIES</p><h2>Made for good days.</h2></div><div class="review-score"><b>4.9</b><span>★★★★★</span><small>based on 12k+ ratings</small></div></div>
+          <div class="review-grid">
+            <article><div class="quote">“</div><p>My Friday pizza ritual is now wonderfully predictable: hot, fast and always delicious.</p><footer><span class="avatar one">M</span><div><b>Meera S.</b><small>Orders weekly</small></div></footer></article>
+            <article><div class="quote">“</div><p>The live tracking is such a small thing, but it makes getting lunch between meetings effortless.</p><footer><span class="avatar two">A</span><div><b>Arjun K.</b><small>Freshly Plus member</small></div></footer></article>
+            <article><div class="quote">“</div><p>So many great neighbourhood places in one beautifully simple app. I’m hooked.</p><footer><span class="avatar three">N</span><div><b>Naina R.</b><small>Food explorer</small></div></footer></article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer"><div class="wrap footer-inner"><a class="brand" href="#top">fresh<span>ly</span></a><p>Good food, delivered with care.</p><div><a href="#restaurants">Restaurants</a><a href="#menu">Menu</a><a href="#how-it-works">How it works</a><a href="#top">Help centre</a></div><small>© 2026 Freshly</small></div></footer>
+
+    <aside class="cart-panel" id="cartPanel" aria-hidden="true">
+      <div class="cart-header"><h2>Your order</h2><button id="closeCart" aria-label="Close cart">×</button></div>
+      <div class="cart-items" id="cartItems"><p class="empty-cart">Your cart is feeling a little empty.</p></div>
+      <div class="cart-footer"><div><span>Subtotal</span><strong id="subtotal">₹0</strong></div><button id="checkout">Checkout <span>→</span></button></div>
+    </aside>
+    <div class="overlay" id="overlay"></div>
+    <div class="toast" id="toast">Added to your order</div>
+    <script src="app.js"></script>
+  </body>
+</html>
